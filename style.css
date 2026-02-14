@@ -13,6 +13,7 @@ button {
     padding: 10px 20px;
     font-size: 1.2rem;
     background-color: #61dafb;
+    color: blue;
     border: none;
     border-radius: 5px;
     cursor: pointer;
